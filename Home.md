@@ -1,3 +1,8 @@
 Welcome to the bmpqtcreator wiki!
 
-Uses /dev/ttyBmpGdb
+Black Magic Probe GDB BMP QtCreator debugger debugging
+
+/dev/ttyACM0 - GDB Port - mapped by udev to /dev/ttyBmpGdb
+/dev/ttyACM1 - GDB Target UART Port - /dev/ttyBmpTarg
+
+
